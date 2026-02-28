@@ -13,7 +13,7 @@
     "@types/sortablejs": "^1.15.8",
     "@zerodevx/svelte-toast": "^0.9.6",
     "daisyui": "^5.0.19",
-    "svelte": "^5.20.2",
+    "svelte": "^5.53.0",
     "svelte-dnd-action": "^0.9.60",
     "vite": "^6.2.0"
   },
